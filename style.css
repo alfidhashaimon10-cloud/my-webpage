@@ -1,0 +1,92 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fdf6f0;
+}
+
+/* Class Selector */
+.header {
+    background-color: #ff7e5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ID Selector */
+#about {
+    background-color: #fff3e6;
+}
+
+/* Navigation Styling */
+.nav {
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+.nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #ff7e5f;
+}
+
+/* Section Styling */
+.section {
+    padding: 20px;
+    margin: 10px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #ff7e5f;
+    color: white;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Gallery using Flexbox */
+.gallery {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap:wrap;
+}
+
+.gallery img {
+    width:270px;
+    height:200px;
+    object-fit:cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3 ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
